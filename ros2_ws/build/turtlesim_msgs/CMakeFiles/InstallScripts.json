@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/cmake_install.cmake",
+		"/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/turtlesim_msgs__py/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

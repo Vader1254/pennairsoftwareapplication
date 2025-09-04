@@ -1,0 +1,8 @@
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:msg/Color.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:msg/Pose.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:action/RotateAbsolute.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/Kill.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/SetPen.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/Spawn.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/TeleportAbsolute.idl
+/Users/thoughtworks/ros2_ws/build/turtlesim_msgs/rosidl_adapter/turtlesim_msgs:srv/TeleportRelative.idl

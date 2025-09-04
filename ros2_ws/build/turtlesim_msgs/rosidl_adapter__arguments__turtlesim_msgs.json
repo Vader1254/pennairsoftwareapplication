@@ -1,0 +1,13 @@
+{
+  "package_name": "turtlesim_msgs",
+  "non_idl_tuples": [
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:msg/Color.msg",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:msg/Pose.msg",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:action/RotateAbsolute.action",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:srv/Kill.srv",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:srv/SetPen.srv",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:srv/Spawn.srv",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:srv/TeleportAbsolute.srv",
+    "/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim_msgs:srv/TeleportRelative.srv"
+  ]
+}

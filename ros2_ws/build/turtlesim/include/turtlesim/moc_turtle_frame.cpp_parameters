@@ -1,0 +1,10 @@
+-I/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim/include
+-I/Users/thoughtworks/.local/share/mamba/envs/ros_env/include/qt
+-I/Users/thoughtworks/.local/share/mamba/envs/ros_env/include/qt/QtWidgets
+-I/Users/thoughtworks/.local/share/mamba/envs/ros_env/include/qt/QtGui
+-I/Users/thoughtworks/.local/share/mamba/envs/ros_env/include/qt/QtCore
+-I/Users/thoughtworks/.local/share/mamba/envs/ros_env/./mkspecs/macx-clang
+-I/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers
+-o
+/Users/thoughtworks/ros2_ws/build/turtlesim/include/turtlesim/moc_turtle_frame.cpp
+/Users/thoughtworks/ros2_ws/src/ros_tutorials/turtlesim/include/turtlesim/turtle_frame.hpp

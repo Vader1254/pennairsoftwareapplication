@@ -1,0 +1,55 @@
+[0.019s] Invoking command in '/Users/thoughtworks/ros2_ws/build/turtlesim': AMENT_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:/Users/thoughtworks/.local/share/mamba/envs/ros_env/opt/gz_cmake_vendor:/Users/thoughtworks/.local/share/mamba/envs/ros_env CONDA_PROMPT_MODIFIER=(ros_env) DYLD_LIBRARY_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib PYTHONPATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/cmake --build /Users/thoughtworks/ros2_ws/build/turtlesim -- -j11 -l11
+[0.116s] [  8%] Linking CXX executable mimic
+[0.116s] [ 25%] Linking CXX executable turtle_teleop_key
+[0.116s] [ 25%] Linking CXX executable draw_square
+[0.141s] [ 33%] Linking CXX executable turtlesim_node
+[0.336s] [ 41%] Built target mimic
+[0.336s] [ 83%] Built target draw_square
+[0.336s] [ 83%] Built target turtle_teleop_key
+[0.336s] [100%] Built target turtlesim_node
+[0.349s] Invoked command in '/Users/thoughtworks/ros2_ws/build/turtlesim' returned '0': AMENT_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:/Users/thoughtworks/.local/share/mamba/envs/ros_env/opt/gz_cmake_vendor:/Users/thoughtworks/.local/share/mamba/envs/ros_env CONDA_PROMPT_MODIFIER=(ros_env) DYLD_LIBRARY_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib PYTHONPATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/cmake --build /Users/thoughtworks/ros2_ws/build/turtlesim -- -j11 -l11
+[0.508s] Invoking command in '/Users/thoughtworks/ros2_ws/build/turtlesim': AMENT_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:/Users/thoughtworks/.local/share/mamba/envs/ros_env/opt/gz_cmake_vendor:/Users/thoughtworks/.local/share/mamba/envs/ros_env CONDA_PROMPT_MODIFIER=(ros_env) DYLD_LIBRARY_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib PYTHONPATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/cmake --install /Users/thoughtworks/ros2_ws/build/turtlesim
+[0.521s] -- Install configuration: ""
+[0.521s] -- Installing: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node
+[0.524s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/install_name_tool: warning: changes being made to the file will invalidate the code signature in: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node
+[0.526s] [cctools-port]: generating fake signature for '/Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtlesim_node'
+[0.536s] -- Installing: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key
+[0.539s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/install_name_tool: warning: changes being made to the file will invalidate the code signature in: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key
+[0.540s] [cctools-port]: generating fake signature for '/Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/turtle_teleop_key'
+[0.548s] -- Installing: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/draw_square
+[0.551s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/install_name_tool: warning: changes being made to the file will invalidate the code signature in: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/draw_square
+[0.552s] [cctools-port]: generating fake signature for '/Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/draw_square'
+[0.560s] -- Installing: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/mimic
+[0.563s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/install_name_tool: warning: changes being made to the file will invalidate the code signature in: /Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/mimic
+[0.564s] [cctools-port]: generating fake signature for '/Users/thoughtworks/ros2_ws/install/turtlesim/lib/turtlesim/mimic'
+[0.572s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images
+[0.572s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/dashing.png
+[0.572s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/galactic.png
+[0.572s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/rolling.png
+[0.572s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/foxy.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/bouncy.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/crystal.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/ardent.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/iron.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/kilted.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/eloquent.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/jazzy.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/images/humble.png
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/launch
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/launch/multisim.launch.py
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/ament_index/resource_index/package_run_dependencies/turtlesim
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/ament_index/resource_index/parent_prefix_path/turtlesim
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.sh
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/environment/ament_prefix_path.dsv
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/environment/path.sh
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/environment/path.dsv
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/local_setup.bash
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/local_setup.sh
+[0.573s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/local_setup.zsh
+[0.574s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/local_setup.dsv
+[0.574s] -- Installing: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/package.dsv
+[0.574s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/ament_index/resource_index/packages/turtlesim
+[0.574s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig.cmake
+[0.574s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/cmake/turtlesimConfig-version.cmake
+[0.574s] -- Up-to-date: /Users/thoughtworks/ros2_ws/install/turtlesim/share/turtlesim/package.xml
+[0.575s] Invoked command in '/Users/thoughtworks/ros2_ws/build/turtlesim' returned '0': AMENT_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs:/Users/thoughtworks/.local/share/mamba/envs/ros_env/opt/gz_cmake_vendor:/Users/thoughtworks/.local/share/mamba/envs/ros_env CONDA_PROMPT_MODIFIER=(ros_env) DYLD_LIBRARY_PATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib PYTHONPATH=/Users/thoughtworks/ros2_ws/install/turtlesim_msgs/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/cmake --install /Users/thoughtworks/ros2_ws/build/turtlesim

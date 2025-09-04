@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: shape_detection
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: keshav1304
+Maintainer-email: 65016661+keshav1304@users.noreply.github.com
+License: TODO: License declaration
+Requires-Dist: setuptools
+Requires-Dist: rclpy
+Requires-Dist: opencv-python
+Requires-Dist: cv_bridge
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

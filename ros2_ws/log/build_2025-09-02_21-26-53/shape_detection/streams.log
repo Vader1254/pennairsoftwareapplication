@@ -1,0 +1,33 @@
+[0.339s] Invoking command in '/Users/thoughtworks/ros2_ws/src/shape_detection': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/thoughtworks/ros2_ws/build/shape_detection/prefix_override:/Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/shape_detection build --build-base /Users/thoughtworks/ros2_ws/build/shape_detection/build install --record /Users/thoughtworks/ros2_ws/build/shape_detection/install.log --single-version-externally-managed install_data
+[0.421s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.421s]   warnings.warn(msg)
+[0.471s] running egg_info
+[0.479s] writing ../../build/shape_detection/shape_detection.egg-info/PKG-INFO
+[0.479s] writing dependency_links to ../../build/shape_detection/shape_detection.egg-info/dependency_links.txt
+[0.479s] writing entry points to ../../build/shape_detection/shape_detection.egg-info/entry_points.txt
+[0.480s] writing requirements to ../../build/shape_detection/shape_detection.egg-info/requires.txt
+[0.480s] writing top-level names to ../../build/shape_detection/shape_detection.egg-info/top_level.txt
+[0.496s] reading manifest file '../../build/shape_detection/shape_detection.egg-info/SOURCES.txt'
+[0.497s] writing manifest file '../../build/shape_detection/shape_detection.egg-info/SOURCES.txt'
+[0.497s] running build
+[0.497s] running build_py
+[0.497s] copying shape_detection/__init__.py -> /Users/thoughtworks/ros2_ws/build/shape_detection/build/lib/shape_detection
+[0.497s] copying shape_detection/shape_detector.py -> /Users/thoughtworks/ros2_ws/build/shape_detection/build/lib/shape_detection
+[0.498s] copying shape_detection/video_publisher.py -> /Users/thoughtworks/ros2_ws/build/shape_detection/build/lib/shape_detection
+[0.498s] running install
+[0.500s] running install_lib
+[0.508s] copying /Users/thoughtworks/ros2_ws/build/shape_detection/build/lib/shape_detection/shape_detector.py -> /Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection
+[0.509s] copying /Users/thoughtworks/ros2_ws/build/shape_detection/build/lib/shape_detection/video_publisher.py -> /Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection
+[0.509s] byte-compiling /Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection/shape_detector.py to shape_detector.cpython-312.pyc
+[0.510s] byte-compiling /Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection/video_publisher.py to video_publisher.cpython-312.pyc
+[0.510s] running install_data
+[0.510s] copying resource/shape_detection -> /Users/thoughtworks/ros2_ws/install/shape_detection/share/ament_index/resource_index/packages
+[0.511s] copying package.xml -> /Users/thoughtworks/ros2_ws/install/shape_detection/share/shape_detection
+[0.511s] running install_egg_info
+[0.519s] removing '/Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection-0.0.0-py3.12.egg-info' (and everything under it)
+[0.519s] Copying ../../build/shape_detection/shape_detection.egg-info to /Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages/shape_detection-0.0.0-py3.12.egg-info
+[0.521s] running install_scripts
+[0.538s] Installing shape_detector script to /Users/thoughtworks/ros2_ws/install/shape_detection/lib/shape_detection
+[0.538s] Installing video_publisher script to /Users/thoughtworks/ros2_ws/install/shape_detection/lib/shape_detection
+[0.538s] writing list of installed files to '/Users/thoughtworks/ros2_ws/build/shape_detection/install.log'
+[0.548s] Invoked command in '/Users/thoughtworks/ros2_ws/src/shape_detection' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/thoughtworks/ros2_ws/build/shape_detection/prefix_override:/Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/thoughtworks/ros2_ws/install/shape_detection/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/shape_detection build --build-base /Users/thoughtworks/ros2_ws/build/shape_detection/build install --record /Users/thoughtworks/ros2_ws/build/shape_detection/install.log --single-version-externally-managed install_data

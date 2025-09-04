@@ -1,0 +1,2 @@
+Invoking command in '/Users/thoughtworks/ros2_ws/build/turtlesim_msgs': CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/thoughtworks/ros2_ws/build/turtlesim_msgs -- -j11 -l11
+Invoked command in '/Users/thoughtworks/ros2_ws/build/turtlesim_msgs' returned '0': CONDA_PROMPT_MODIFIER=(base) SHLVL=2 _=/usr/bin/env /opt/homebrew/bin/cmake --build /Users/thoughtworks/ros2_ws/build/turtlesim_msgs -- -j11 -l11

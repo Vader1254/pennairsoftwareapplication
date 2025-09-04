@@ -1,0 +1,40 @@
+[0.344s] Invoking command in '/Users/thoughtworks/ros2_ws/src/py_pubsub': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/thoughtworks/ros2_ws/build/py_pubsub/prefix_override:/Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /Users/thoughtworks/ros2_ws/build/py_pubsub/build install --record /Users/thoughtworks/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data
+[0.426s] /Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.426s]   warnings.warn(msg)
+[0.475s] running egg_info
+[0.483s] creating ../../build/py_pubsub/py_pubsub.egg-info
+[0.483s] writing ../../build/py_pubsub/py_pubsub.egg-info/PKG-INFO
+[0.483s] writing dependency_links to ../../build/py_pubsub/py_pubsub.egg-info/dependency_links.txt
+[0.483s] writing entry points to ../../build/py_pubsub/py_pubsub.egg-info/entry_points.txt
+[0.484s] writing requirements to ../../build/py_pubsub/py_pubsub.egg-info/requires.txt
+[0.484s] writing top-level names to ../../build/py_pubsub/py_pubsub.egg-info/top_level.txt
+[0.484s] writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.500s] reading manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.500s] adding license file 'LICENSE'
+[0.501s] writing manifest file '../../build/py_pubsub/py_pubsub.egg-info/SOURCES.txt'
+[0.501s] running build
+[0.501s] running build_py
+[0.501s] creating /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[0.501s] copying py_pubsub/__init__.py -> /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[0.501s] copying py_pubsub/publisher_member_function.py -> /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[0.501s] copying py_pubsub/subscriber_member_function.py -> /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub
+[0.502s] running install
+[0.504s] running install_lib
+[0.512s] creating /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub
+[0.512s] copying /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub/__init__.py -> /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub
+[0.512s] copying /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub/publisher_member_function.py -> /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub
+[0.513s] copying /Users/thoughtworks/ros2_ws/build/py_pubsub/build/lib/py_pubsub/subscriber_member_function.py -> /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub
+[0.513s] byte-compiling /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub/__init__.py to __init__.cpython-312.pyc
+[0.513s] byte-compiling /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub/publisher_member_function.py to publisher_member_function.cpython-312.pyc
+[0.513s] byte-compiling /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub/subscriber_member_function.py to subscriber_member_function.cpython-312.pyc
+[0.514s] running install_data
+[0.514s] creating /Users/thoughtworks/ros2_ws/install/py_pubsub/share/ament_index/resource_index/packages
+[0.514s] copying resource/py_pubsub -> /Users/thoughtworks/ros2_ws/install/py_pubsub/share/ament_index/resource_index/packages
+[0.514s] copying package.xml -> /Users/thoughtworks/ros2_ws/install/py_pubsub/share/py_pubsub
+[0.514s] running install_egg_info
+[0.523s] Copying ../../build/py_pubsub/py_pubsub.egg-info to /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages/py_pubsub-0.0.0-py3.12.egg-info
+[0.524s] running install_scripts
+[0.541s] Installing listener script to /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/py_pubsub
+[0.541s] Installing talker script to /Users/thoughtworks/ros2_ws/install/py_pubsub/lib/py_pubsub
+[0.541s] writing list of installed files to '/Users/thoughtworks/ros2_ws/build/py_pubsub/install.log'
+[0.551s] Invoked command in '/Users/thoughtworks/ros2_ws/src/py_pubsub' returned '0': CONDA_PROMPT_MODIFIER=(ros_env) PYTHONPATH=/Users/thoughtworks/ros2_ws/build/py_pubsub/prefix_override:/Users/thoughtworks/.local/share/mamba/envs/ros_env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/thoughtworks/ros2_ws/install/py_pubsub/lib/python3.12/site-packages:${PYTHONPATH} SHLVL=2 _=/Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/env __CF_USER_TEXT_ENCODING=0x1F6:0x0:0x0 /Users/thoughtworks/.local/share/mamba/envs/ros_env/bin/python3.12 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_pubsub build --build-base /Users/thoughtworks/ros2_ws/build/py_pubsub/build install --record /Users/thoughtworks/ros2_ws/build/py_pubsub/install.log --single-version-externally-managed install_data

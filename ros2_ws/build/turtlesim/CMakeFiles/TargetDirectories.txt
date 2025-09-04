@@ -1,0 +1,13 @@
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/uninstall.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/turtlesim_uninstall.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/turtlesim_node.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/turtle_teleop_key.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/draw_square.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/mimic.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/test.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/edit_cache.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/rebuild_cache.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/list_install_components.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/install.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/install/local.dir
+/Users/thoughtworks/ros2_ws/build/turtlesim/CMakeFiles/install/strip.dir
