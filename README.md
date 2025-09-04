@@ -23,9 +23,6 @@ This algorithm ran efficienty and is extended to video in `part2.py`. It was par
 
 Results in folder titled `assets`.
 
-!(./assets/Fast-part1.png)
-
-
 ## SLOW ALGORITHM
 
 After feedback from Ethan (at the PennAir info session and Office Hours), I rethought the problem from first principles, thinking about how I, as a human, am interpreting the shapes on the image. Humans detect shapes largely by colour differences. Colour remains homogenous within the shape, but varies in the background. 
