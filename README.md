@@ -23,6 +23,8 @@ This algorithm ran efficienty and is extended to video in `part2.py`. It was par
 
 Results in folder titled `assets`.
 
+!(./assets/Fast-part1.png)
+
 
 ## SLOW ALGORITHM
 
